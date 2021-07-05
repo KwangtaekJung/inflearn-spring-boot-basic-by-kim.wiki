@@ -52,4 +52,4 @@ public class TimeTraceAop {
   <img src="https://user-images.githubusercontent.com/78452555/124409316-0f2d1880-dd83-11eb-8296-72ea0d2b2bac.png" width="500">  
 
 - 실제 Proxy가 주입되는지 콘솔에 출력해서 확인하기  
-
+  - memberService = class com.example.service.MemberService$$EnhancerBySpringCGLIB$$15b7bedc
