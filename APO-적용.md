@@ -43,13 +43,13 @@ public class TimeTraceAop {
   <img src="https://user-images.githubusercontent.com/78452555/124409183-cbd2aa00-dd82-11eb-966d-bfc4840e1830.png" width="500">  
 
 - AOP 적용 후 의존관계  
-![image](https://user-images.githubusercontent.com/78452555/124409227-dc832000-dd82-11eb-8eda-1f8af7029497.png)
+  <img src="https://user-images.githubusercontent.com/78452555/124409227-dc832000-dd82-11eb-8eda-1f8af7029497.png" width="500">  
 
 - AOP 적용 전 전체 그림  
-![image](https://user-images.githubusercontent.com/78452555/124409280-fa508500-dd82-11eb-8cbc-570b6f09882e.png)
+  <img src="https://user-images.githubusercontent.com/78452555/124409280-fa508500-dd82-11eb-8cbc-570b6f09882e.png" width="500">  
 
 - AOP 적용 후 전체 그림  
-![image](https://user-images.githubusercontent.com/78452555/124409316-0f2d1880-dd83-11eb-8296-72ea0d2b2bac.png)
+  <img src="https://user-images.githubusercontent.com/78452555/124409316-0f2d1880-dd83-11eb-8296-72ea0d2b2bac.png" width="500">  
 
 - 실제 Proxy가 주입되는지 콘솔에 출력해서 확인하기  
 
